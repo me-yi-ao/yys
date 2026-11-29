@@ -1,8 +1,8 @@
 {
-  "lastCode": 107,
-  "versionName": "1.1.13",
-  "log": "1. 悬浮窗「暂停」改为暂停/继续同键：点暂停即停手、按钮变「继续」，点继续猫图标变回绿色并从断点接着跑（不重置任务进度，暂停时长不计入 30 秒步进 / 卡住超时）；\n2. 狩猎逢魔第21步去掉全部进入条件判定：识别到「3分钟内有采集奖励」即点左上返回，随后第22步点「确认」并跳回第16步；\n3. 新增集结场景左上返回模板（旧两枚实机仅 0.44/0.58，第21步只能盲点）；\n4. 探索五处看门狗保持只记日志、不点左上返回；狩猎逢魔第14步点现世逢魔最多3次（15秒未见即跳第15步），第17步无火苗重复第16步上限10轮",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.1.13/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.1.13/haoyue.apk",
-  "md5": "f992375932a511a924f3ff39253dd0f5"
+  "lastCode": 108,
+  "versionName": "1.1.14",
+  "log": "1. 优化寄养功能。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.1.14/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.1.14/haoyue.apk",
+  "md5": "299bee31a22662cc74c7b231b4844bc5"
 }
