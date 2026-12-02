@@ -1,8 +1,8 @@
 {
-  "lastCode": 110,
-  "versionName": "1.1.16",
-  "log": "1. 优化寄养功能。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.1.16/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.1.16/haoyue.apk",
-  "md5": "D8206BC917F3DC40AB1CF4D9CA395C7F"
+  "lastCode": 111,
+  "versionName": "1.1.17",
+  "log": "1. 修复金币妖怪 / 石距冷却时间读数：识别页面上的「时 / 分 / 秒」文字，按真实时长等待（「7时6分」按 7 小时 6 分等，「7分6秒」按 7 分 6 秒等），不再把「41分22秒」误读成 41 时 22 分；\n2. 冷却读数判不出单位时不再瞎等，改为 5 分钟复查；日志改为输出「X时Y分Z秒」与真实等待秒数。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.1.17/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.1.17/haoyue.apk",
+  "md5": "8EB1F8A4E8982257AC948C1BAEBA37F9"
 }
