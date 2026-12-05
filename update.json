@@ -1,8 +1,8 @@
 {
-  "lastCode": 113,
-  "versionName": "1.1.19",
-  "log": "1. 优化一键日常功能；\n2. 优化寄养功能。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.1.19/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.1.19/haoyue.apk",
-  "md5": "D30A73BF0DD5E3AABDA6C57D6398AEF6"
+  "lastCode": 135,
+  "versionName": "1.2.19",
+  "log": "1. 优化斗技功能（新增第9步「恭喜晋升」识别）、金币妖怪与石距功能（新增右下角挑战按钮识别）；\n2. 更新石距功能：新增「愤怒的石距」图样识别（含冷却态）。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.19/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.19/haoyue.apk",
+  "md5": "15ED3A028F51C36BAAB16F9CA4793F5D"
 }
