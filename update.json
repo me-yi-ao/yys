@@ -1,8 +1,8 @@
 {
-  "lastCode": 135,
-  "versionName": "1.2.19",
-  "log": "1. 优化斗技功能（新增第9步「恭喜晋升」识别）、金币妖怪与石距功能（新增右下角挑战按钮识别）；\n2. 更新石距功能：新增「愤怒的石距」图样识别（含冷却态）。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.19/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.19/haoyue.apk",
-  "md5": "15ED3A028F51C36BAAB16F9CA4793F5D"
+  "lastCode": 136,
+  "versionName": "1.2.20",
+  "log": "1. 优化一键日常花合战：新增「任务」页签识别，先切到任务页再点「全部领取」；\n2. 优化式神委派：修复「完成」行识别不到、列表不展开导致的空转；\n3. 修复花合战「获得奖励」弹窗识别区域偏移。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.20/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.20/haoyue.apk",
+  "md5": "0624C9253AE60CFE4B842FE2A6AA54A9"
 }
