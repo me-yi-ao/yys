@@ -1,8 +1,8 @@
 {
-  "lastCode": 143,
-  "versionName": "1.2.27",
-  "log": "1. 优化一键日常：商店图标识别改为按实机画面重制模板，并扩充多档缩放比例，解决大分辨率设备识别不到商店、一直点击右下角的问题；\n2. 优化一键日常：商店识别阈值下调至 0.78，并按同一底栏的其它图标逐个实测校验，不会把相邻功能图标误认成商店。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.27/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.27/haoyue.apk",
-  "md5": "816D930CC6C881837E57911ACFFA8E17"
+  "lastCode": 144,
+  "versionName": "1.2.28",
+  "log": "1. 优化御灵：修复进入副本时位置判断错误、跳过庭院探索灯笼的问题，改为识别到灯笼图标再点击进入；\n2. 优化一键绘卷：探索功能执行轮数调整为 3 轮。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.28/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.28/haoyue.apk",
+  "md5": "E47908C5E55A17984952A7A78D0C38D7"
 }
