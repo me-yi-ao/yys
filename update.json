@@ -1,8 +1,8 @@
 {
-  "lastCode": 136,
-  "versionName": "1.2.20",
-  "log": "1. 优化一键日常花合战：新增「任务」页签识别，先切到任务页再点「全部领取」；\n2. 优化式神委派：修复「完成」行识别不到、列表不展开导致的空转；\n3. 修复花合战「获得奖励」弹窗识别区域偏移。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.20/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.20/haoyue.apk",
-  "md5": "0624C9253AE60CFE4B842FE2A6AA54A9"
+  "lastCode": 141,
+  "versionName": "1.2.25",
+  "log": "1. 优化寮突：突破打满后回庭院等冷却，不再反复空点格子；\n2. 优化寄养：上下翻屏查找高星太鼓，修复误点跨区；\n3. 优化寄养与觉醒、探索、寮突多选时的抢占与等待；\n4. 优化签到、寄养的一键完成状态区分，已完成直接返回；\n5. 优化金币妖怪：补齐结算与关闭加成；\n6. 优化狩猎逢魔：去掉开头签到步骤；\n7. 修复安卓 14、15 上悬浮窗提示「截图未就绪」无法识图。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.25/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.25/haoyue.apk",
+  "md5": "D7812D4586741E866286399CE8A2018A"
 }
