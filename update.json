@@ -1,8 +1,8 @@
 {
-  "lastCode": 144,
-  "versionName": "1.2.28",
-  "log": "1. 优化御灵：修复进入副本时位置判断错误、跳过庭院探索灯笼的问题，改为识别到灯笼图标再点击进入；\n2. 优化一键绘卷：探索功能执行轮数调整为 3 轮。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.28/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.28/haoyue.apk",
-  "md5": "E47908C5E55A17984952A7A78D0C38D7"
+  "lastCode": 145,
+  "versionName": "1.2.29",
+  "log": "优化一键日常：修复部分设备上商店图标识别不到、一直点击右下角的问题。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.29/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.29/haoyue.apk",
+  "md5": "7ADD9DB6F1902C736FC10571E772FE3A"
 }
