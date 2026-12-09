@@ -1,8 +1,8 @@
 {
-  "lastCode": 142,
-  "versionName": "1.2.26",
-  "log": "1. 优化个突：突破券打满后正确关闭面板、返回庭院，顺畅衔接下一个功能；\n2. 优化个突：进入突破列表时券已用完则直接收尾，不再空点格子；\n3. 优化探索：打完怪清空地图后不再误判为准备页而退出探索，按右移/收尾继续推进。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.26/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.26/haoyue.apk",
-  "md5": "7FB11DE10354425735C9EA947727A6FC"
+  "lastCode": 143,
+  "versionName": "1.2.27",
+  "log": "1. 优化一键日常：商店图标识别改为按实机画面重制模板，并扩充多档缩放比例，解决大分辨率设备识别不到商店、一直点击右下角的问题；\n2. 优化一键日常：商店识别阈值下调至 0.78，并按同一底栏的其它图标逐个实测校验，不会把相邻功能图标误认成商店。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.27/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.27/haoyue.apk",
+  "md5": "816D930CC6C881837E57911ACFFA8E17"
 }
