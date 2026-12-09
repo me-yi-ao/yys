@@ -1,8 +1,8 @@
 {
-  "lastCode": 141,
-  "versionName": "1.2.25",
-  "log": "1. 优化寮突：突破打满后回庭院等冷却，不再反复空点格子；\n2. 优化寄养：上下翻屏查找高星太鼓，修复误点跨区；\n3. 优化寄养与觉醒、探索、寮突多选时的抢占与等待；\n4. 优化签到、寄养的一键完成状态区分，已完成直接返回；\n5. 优化金币妖怪：补齐结算与关闭加成；\n6. 优化狩猎逢魔：去掉开头签到步骤；\n7. 修复安卓 14、15 上悬浮窗提示「截图未就绪」无法识图。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.25/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.25/haoyue.apk",
-  "md5": "D7812D4586741E866286399CE8A2018A"
+  "lastCode": 142,
+  "versionName": "1.2.26",
+  "log": "1. 优化个突：突破券打满后正确关闭面板、返回庭院，顺畅衔接下一个功能；\n2. 优化个突：进入突破列表时券已用完则直接收尾，不再空点格子；\n3. 优化探索：打完怪清空地图后不再误判为准备页而退出探索，按右移/收尾继续推进。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.26/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.26/haoyue.apk",
+  "md5": "7FB11DE10354425735C9EA947727A6FC"
 }
