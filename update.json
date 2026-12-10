@@ -1,8 +1,8 @@
 {
-  "lastCode": 145,
-  "versionName": "1.2.29",
-  "log": "优化一键日常：修复部分设备上商店图标识别不到、一直点击右下角的问题。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.29/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.29/haoyue.apk",
-  "md5": "7ADD9DB6F1902C736FC10571E772FE3A"
+  "lastCode": 147,
+  "versionName": "1.2.31",
+  "log": "优化悬浮窗猫头图标：换用新版图标，尺寸按需缩小。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.31/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.31/haoyue.apk",
+  "md5": "1F8A46D3D7507867CC5287F6D63A9A79"
 }
