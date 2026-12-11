@@ -1,8 +1,8 @@
 {
-  "lastCode": 147,
-  "versionName": "1.2.31",
-  "log": "优化悬浮窗猫头图标：换用新版图标，尺寸按需缩小。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.31/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.31/haoyue.apk",
-  "md5": "1F8A46D3D7507867CC5287F6D63A9A79"
+  "lastCode": 150,
+  "versionName": "1.2.34",
+  "log": "优化个突特殊机制退出速度、探索底栏识别与个突券数判定。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.34/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.34/haoyue.apk",
+  "md5": "21F72087A439C07362970C2C9E04E775"
 }
