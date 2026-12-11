@@ -1,8 +1,8 @@
 {
-  "lastCode": 153,
-  "versionName": "1.2.37",
-  "log": "优化式神委派白框行位与回庭院识别，一键日常新增式神委派。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.37/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.37/haoyue.apk",
-  "md5": "A5EC0CC4449E8808C2C6C38A5CEFDB7E"
+  "lastCode": 154,
+  "versionName": "1.2.38",
+  "log": "修复个突特殊机制重复计数导致只退一次的问题。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.38/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.38/haoyue.apk",
+  "md5": "C4C720421F43AD4C1FCAB86925BBE142"
 }
