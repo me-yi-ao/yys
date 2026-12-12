@@ -1,8 +1,8 @@
 {
-  "lastCode": 157,
-  "versionName": "1.2.41",
-  "log": "修复探索/一键绘卷卡在探索底栏（误触「点击屏幕继续」）；探索底栏锚点重做，30 秒无动作自动返回；未知页兜底不再打断战斗；个突特殊机制 4 轮退场修复；式神委派白框识别；悬浮窗猫头缩小。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.41/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.41/haoyue.apk",
-  "md5": "82B984FC6B006FF3853CA267CB2C3C7C"
+  "lastCode": 160,
+  "versionName": "1.2.44",
+  "log": "修复一键绘卷探索阶段误入战备页/其他页面后永久卡死：连续 25 秒无任何动作即左上返回重进；仅作用于一键绘卷，单探索与一键日常不受影响。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.44/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.44/haoyue.apk",
+  "md5": "04839486E546B0CE095D9AFA043ADAD8"
 }
