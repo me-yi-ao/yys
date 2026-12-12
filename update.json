@@ -1,8 +1,8 @@
 {
-  "lastCode": 160,
-  "versionName": "1.2.44",
-  "log": "修复一键绘卷探索阶段误入战备页/其他页面后永久卡死：连续 25 秒无任何动作即左上返回重进；仅作用于一键绘卷，单探索与一键日常不受影响。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.44/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.44/haoyue.apk",
-  "md5": "04839486E546B0CE095D9AFA043ADAD8"
+  "lastCode": 161,
+  "versionName": "1.2.45",
+  "log": "1. 优化探索功能；2. 优化寮突功能。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.45/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.45/haoyue.apk",
+  "md5": "710FCA3FA92505D5C880551526ED87D9"
 }
