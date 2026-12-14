@@ -1,8 +1,8 @@
 {
-  "lastCode": 169,
-  "versionName": "1.2.53",
-  "log": "1. 优化一键日常功能。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.53/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.53/haoyue.apk",
-  "md5": "CCC00868DC4059370AD0DD3BA5EBEF30"
+  "lastCode": 170,
+  "versionName": "1.2.54",
+  "log": "1. 新增全域识别点击：识别到设置页自动点右上X关闭。\n2. 觉醒支持开关加成：开打前自动打开、结束自动关闭。\n3. 修复截图回调异常导致App闪退。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.54/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.54/haoyue.apk",
+  "md5": "60CCAA004CA4DF08562D6A0CDD19ACB9"
 }
