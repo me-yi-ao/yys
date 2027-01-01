@@ -1,8 +1,8 @@
 {
-  "lastCode": 230,
-  "versionName": "1.2.115",
-  "log": "1. 优化部分机型无法退出游戏问题\n2. 优化通用活动爬塔\n3. 优化主题自动更换导致一键日常和寄养失效问题",
-  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.115/haoyue.apk",
-  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.115/haoyue.apk",
-  "md5": "E204A4F81E63A0028C90A1172959CDF7"
+  "lastCode": 232,
+  "versionName": "1.2.117",
+  "log": "优化自动一键日常",
+  "apkUrl": "https://gh-proxy.org/https://github.com/me-yi-ao/yys/releases/download/v1.2.117/haoyue.apk",
+  "apkUrlBak": "https://github.com/me-yi-ao/yys/releases/download/v1.2.117/haoyue.apk",
+  "md5": "43B5D603D5D4711AF98C5799AF67D208"
 }
